@@ -9,8 +9,7 @@ Wiki Pages - Home, Documentation, ProtoSS Documentation, Roadmap
 
 ## 1.04  
 XeltoSS Object  
-Transform ProtoSS to XeltoSS Example based on XeltoSS  
-Inline Morph Example based on XeltoSS  
+Transform ProtoSS to XeltoSS Example [ES6 Class] based on XeltoSS  
 XeltoSS Documentation 
 
 ## 1.05  

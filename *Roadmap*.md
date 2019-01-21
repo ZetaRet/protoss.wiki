@@ -20,11 +20,8 @@ XeltoSS getter/setter lookup alternative update.
 Inline morph examples using printed XeltoSS ES6 Classes and protected/private/internal/namespace scope design template.  
 Copy, Install and Examples update.  
 
-## 1.05 [Pending]  
+## 1.05  
 SkytoSS Object  
-GPU Acceleration Example based on SkytoSS  
-Web Workers Example based on SkytoSS  
-Parallel Development based on SkytoSS  
-SkytoSS Documentation
+SkytoSS Documentation  
 
 ## GG

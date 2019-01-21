@@ -13,8 +13,6 @@ Transform ProtoSS to XeltoSS Example [ES6 Class] based on XeltoSS
 Protected scope using printed XeltoSS ES6 Classes [Example and design template]  
 XeltoSS Documentation  
 Update in protoss.all.js, documentation and repository structure  
-
-## 1.04c  
 Atom Snippets created for ProtoSS Class, Package, Method and Variable.  
 XeltoSS getter/setter lookup alternative update.  
 Inline morph examples using printed XeltoSS ES6 Classes and protected/private/internal/namespace scope design template.  
@@ -23,5 +21,6 @@ Copy, Install and Examples update.
 ## 1.05  
 SkytoSS Object  
 SkytoSS Documentation  
+update in protoss.all.js, multiple typing in interface arguments  
 
 ## GG

@@ -5,7 +5,7 @@
 - [Basic ProtoSS functionality](https://github.com/ZetaRet/protoss/blob/master/dox/protoss.md)  
   __Included Extensions:__  
   - [ProtoSS - Class/Interface/Header Manager](https://github.com/ZetaRet/protoss/blob/master/protoss/ProtoSS.md)  
-  - [SkytoSS - Accelerator, ProtoSS GPU Acceleration and Web Workers](https://github.com/ZetaRet/protoss/blob/master/skytoss/SkytoSS.md)  
   - [XeltoSS - Transformator to JS Class](https://github.com/ZetaRet/protoss/blob/master/xeltoss/XeltoSS.md)  
+  - [SkytoSS - Accelerator, ProtoSS GPU Acceleration and Web Workers](https://github.com/ZetaRet/protoss/blob/master/skytoss/SkytoSS.md)  
 
-`Links to Markdown generated documents based JSON descriptors`  
+`Links to Markdown generated documents based on JSON descriptors`  

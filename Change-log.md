@@ -1,0 +1,51 @@
+## Change log  
+
+__1.4.1__  
+
+- Node.js polyfills and module  
+
+__1.3.0__  
+
+- VSCode snippets  
+
+__1.2.0__  
+
+- updated extension documentation  
+
+__1.1.0__  
+
+- Atom support with ProtoSS IDE  
+- XeltoSS examples  
+- updated documentation  
+- protossdox.json and jsondox_template.json  
+
+__1.0.5__  
+- SkytoSS Object  
+- SkytoSS Documentation  
+- update in protoss.all.js, multiple typing in interface arguments  
+
+__1.0.4__  
+- XeltoSS Object  
+- Transform ProtoSS to XeltoSS Example [ES6 Class] based on XeltoSS  
+- Protected scope using printed XeltoSS ES6 Classes [Example and design template]  
+- XeltoSS Documentation  
+- Update in protoss.all.js, documentation and repository structure  
+- Atom Snippets created for ProtoSS Class, Package, Method and Variable.  
+- Inline morph examples using printed XeltoSS ES6 Classes and protected/private/internal/namespace scope design template.  
+- Copy, Install and Examples update.  
+
+__1.0.3__  
+- ProtoSS Object as extension  
+- Mass Resolve Example based on ProtoSS  
+- ProtoSS Documentation  
+- New MD Dox  
+- Wiki Pages  
+
+__1.0.2__  
+
+- protoss.all.js and code examples  
+
+__1.0.1__  
+
+- basic ProtoSS functionality in protoss.js and min version  
+- eclipse templates  

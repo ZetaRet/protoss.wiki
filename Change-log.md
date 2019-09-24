@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.4.2__  
+
+- updated MD and Wiki documentation  
+
 __1.4.1__  
 
 - Node.js polyfills and module  

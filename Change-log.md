@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.4.3__  
+
+- unbound `protossdox.json` from `ide-protoss`  
+
 __1.4.2__  
 
 - updated MD and Wiki documentation  

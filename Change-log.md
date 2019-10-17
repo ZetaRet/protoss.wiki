@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.4.4__  
+
+- `protossdox.json` ext list in `ProtoSS`, `XeltoSS`, `SkytoSS`  
+
 __1.4.3__  
 
 - unbound `protossdox.json` from `ide-protoss`  

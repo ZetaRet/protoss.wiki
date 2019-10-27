@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.4.5__  
+
+- `String.substr` polyfill in `protoss.book.of.cheese`  
+
 __1.4.4__  
 
 - `protossdox.json` ext list in `ProtoSS`, `XeltoSS`, `SkytoSS`  

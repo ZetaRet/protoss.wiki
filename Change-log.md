@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.5.0__  
+
+- add `version` and `license` in `protossdox.json`  
+
 __1.4.5__  
 
 - `String.substr` polyfill in `protoss.book.of.cheese`  

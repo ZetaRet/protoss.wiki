@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.6.0__  
+
+- add `AccessAttribute.js` in `xeltoss`  
+
 __1.5.0__  
 
 - add `version` and `license` in `protossdox.json`  

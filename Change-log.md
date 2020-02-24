@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.7.0__  
+
+- add `eslint` config  
+
 __1.6.0__  
 
 - add `AccessAttribute.js` in `xeltoss`  

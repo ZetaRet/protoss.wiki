@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.7.1__  
+
+- update `eslint` config to support all `env` `parserOptions` `rules`  
+
 __1.7.0__  
 
 - add `eslint` config  

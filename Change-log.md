@@ -1,5 +1,9 @@
 ## Change log  
 
+__1.7.2__  
+
+- bump `version` in all files to `1.7.0`  
+
 __1.7.1__  
 
 - update `eslint` config to support all `env` `parserOptions` `rules`  

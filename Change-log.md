@@ -1,5 +1,13 @@
 ## Change log  
 
+__v1.8.0__  
+
+- add `@types` for `TypeScript` support  
+
+__v1.7.3__  
+
+- update image links in `README.md`  
+
 __1.7.2__  
 
 - bump `version` in all files to `1.7.0`  

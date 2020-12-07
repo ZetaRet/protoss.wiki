@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.2__  
+
+- remove comments from `.js` files  
+
 __v1.8.1__  
 
 - update `README.md` and `.json` descriptors  

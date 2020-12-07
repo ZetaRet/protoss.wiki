@@ -1,5 +1,9 @@
 ## Change log  
 
+__v1.8.1__  
+
+- update `README.md` and `.json` descriptors  
+
 __v1.8.0__  
 
 - add `@types` for `TypeScript` support  

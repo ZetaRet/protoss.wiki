@@ -1,5 +1,10 @@
 ## Change log  
 
+__v1.9.0__  
+
+- add `package.json`  
+- move d.ts to package  
+
 __v1.8.2__  
 
 - remove comments from `.js` files  
